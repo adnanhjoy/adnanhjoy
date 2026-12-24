@@ -1,6 +1,5 @@
 ![](https://komarev.com/ghpvc/?username=engadnanhossain&color=blue)
-<h2 align="center"> 👋 Hi, I'm Adnan Hossain! </h2>
-<p align="center"><a href="https://github.com/search?q=author%3Aadnanhjoy+-user%3Aadnanhjoy+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests"><img src="https://img.shields.io/badge/Open_Source_Contribution-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Open Source Contribution" /></a></p>
+<h2 align="center"> 👋 Hi, I'm Adnan Hossain!<br><br><a href="https://github.com/search?q=author%3Aadnanhjoy+-user%3Aadnanhjoy+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests"><img src="https://img.shields.io/badge/Open_Source_Contribution-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Open Source Contribution" /></a></h2>
 <h3 align="center"> 🚀 Full Stack Developer | MERN Stack Enthusiast </h3>
 
 As a developer, I create, innovate, and refine digital experiences to ensure users enjoy seamless interactions. My passion lies in designing intuitive interfaces, structuring efficient architectures, and implementing engineering principles to craft high-quality products that users love.  
