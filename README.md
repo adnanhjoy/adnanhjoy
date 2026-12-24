@@ -1,4 +1,7 @@
 ![](https://komarev.com/ghpvc/?username=engadnanhossain&color=blue)
+
+[![Open Source Contribution](https://img.shields.io/badge/Open_Source_Contribution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/search?q=author%3Aadnanhjoy+-user%3Aadnanhjoy+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
+
 <h2 align="center"> 👋 Hi, I'm Adnan Hossain! </h2>
 <h3 align="center"> 🚀 Full Stack Developer | MERN Stack Enthusiast </h3>
 
