@@ -1,0 +1,40 @@
+name: Update GitHub stats
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download stats image
+        env:
+          STATS_URL: https://commitinsights.vercel.app/api/insight?username=adnanhjoy&theme=github_dark&graph=false&languages=true&streak=true&stats=true&header=false&summary=false&profile=false
+        run: |
+          tmp="$(mktemp)"
+          curl -fsSL --retry 4 --retry-delay 10 --retry-all-errors --max-time 60 -o "$tmp" "$STATS_URL"
+          # Keep the previous image if the service returns an error card.
+          for text in "<svg" "Total Stars Earned" "Most Used Languages" "Total Contributions" "</svg>"; do
+            grep -qF "$text" "$tmp" || { echo "::error::Unexpected stats image, missing: $text"; exit 1; }
+          done
+          cp "$tmp" assets/github-stats.svg
+
+      - name: Commit if changed
+        run: |
+          git add assets/github-stats.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: Update GitHub stats"
+          git push
